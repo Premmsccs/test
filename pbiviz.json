@@ -1,0 +1,24 @@
+{
+  "visual": {
+    "name": "FreightAIAssistant",
+    "displayName": "Freight AI Assistant",
+    "guid": "FreightAIAssistant1234567890",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "AI-powered freight data assistant with SQL, charts and insights",
+    "supportUrl": "http://localhost:5000",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "3.8.0",
+  "author": {
+    "name": "premkumar",
+    "email": "prem1223@email.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "stringResources": []
+}
